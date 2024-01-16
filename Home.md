@@ -14,6 +14,8 @@ Framework desenvolvido de maneira modular, na qual cada recurso que ele disponib
 
 * Spring Boot: módulo de configurações do Spring.
 
+* Spring Boot Test: módulo de configurações para teste do Spring
+
 ## Módulos curso Formação Java e Spring Boot
 
 * [API RESTful]()
