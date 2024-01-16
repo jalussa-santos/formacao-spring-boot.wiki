@@ -1,6 +1,4 @@
-#  Spring
-
-### Spring Framework 
+#  Spring Framework 
 
 Framework desenvolvido de maneira modular, na qual cada recurso que ele disponibiliza é representado por um módulo, que pode ser adicionado em uma aplicação java conforme as necessidades. Criado em meados de 2002 por Rod Johnson, que se tornou bastante popular e adotado ao redor do mundo devido a sua simplicidade e facilidade de integração com outras tecnologias. Exemplos de módulos: 
 
@@ -11,6 +9,7 @@ Framework desenvolvido de maneira modular, na qual cada recurso que ele disponib
 * Spring Transactions: módulo para gerenciar o controle transacional;
 
 * Spring Boot: módulo de configurações do Spring.
+
 
 #  Configurações iniciais
 
