@@ -18,7 +18,7 @@ Framework desenvolvido de maneira modular, na qual cada recurso que ele disponib
 
 ## Módulos curso Formação Java e Spring Boot
 
-* [API RESTful]()
+* [API RESTful](https://github.com/jalussa-santos/formacao-spring-boot/wiki/API-RESTful)
 * [Boas práticas]()
 * [Desenvolvimento avançado]()
 
