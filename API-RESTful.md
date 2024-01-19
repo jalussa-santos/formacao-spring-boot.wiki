@@ -29,6 +29,7 @@
 
 - A classe `application`, possui uma anotação @SpringBootApplication, com um método main. Este chama um método estático denominado run de uma classe do Spring nomeada SpringApplication. Portanto, para rodar o projeto, basta rodar essa classe com o método main, que estamos chamando essa classe do Spring SpringApplication com o método run. É este método que inicializa o projeto.
 
+- Para acessar a aplicação, basta acessar a URL `localhost:8080`
 
 #  Mapeando requisições
 
@@ -36,4 +37,8 @@
 - A anotação @RestController é essencial para que o Spring Boot reconheça a classe como um controlador REST, o que permite que as requisições HTTP sejam devidamente mapeadas para os métodos dentro da classe. Sem essa anotação, o Spring não consegue expor os endpoints da API, o que pode levar ao erro 404 - Not Found ao tentar acessar o recurso. Continue assim, prestando atenção aos detalhes das anotações e ao funcionamento do Spring Boot.
 
 ###  @GetMapping
-- A anotação @GetMapping é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método olaMundo() na classe HelloController possui a anotação @GetMapping e é mapeado para a URL /hello. Quando você acessar localhost:8080/hello no navegador, a mensagem "Hello World!" será exibida.
+- A anotação @GetMapping é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método olaMundo() na classe HelloController possui a anotação @GetMapping e é mapeado para a URL /hello. Quando você acessar `localhost:8080/hello` no navegador, a mensagem "Hello World!" será exibida.
+
+
+### @RequestMapping
+- A anotação @RequestMapping é usada para mapear uma requisição HTTP para um método específico em um controller. No contexto do projeto, a classe HelloController possui a anotação @RequestMapping("/hello"), o que significa que todos os métodos dentro dessa classe serão mapeados para a URL /hello. Portanto, quando você acessar localhost:8080/hello no navegador, o método correspondente será executado e a mensagem "Hello World!" será exibida.
