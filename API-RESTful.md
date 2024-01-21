@@ -31,7 +31,7 @@
 
 - Para acessar a aplicação, basta acessar a URL `localhost:8080`
 
-#  Mapeando requisições
+# Anotações para requisições
 
 ###  Controller
 - Controller é uma classe responsável por receber as requisições HTTP e direcioná-las para as ações corretas dentro de uma aplicação. No contexto do curso, o controller é responsável por receber as requisições relacionadas aos médicos e executar as ações correspondentes, como cadastrar um novo médico. Ele utiliza anotações, como `@RestController` e `@RequestMapping`, para mapear as URLs e definir os métodos que serão executados para cada tipo de requisição.
@@ -47,4 +47,12 @@
 
 ###  @GetMapping
 - A anotação `@GetMapping` é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
+
+# Utilitários para transferência de dados
+
+### JSON (JavaScript Object Notation)
+- JSON é um formato utilizado para representação de informações, assim como XML e CSV. Uma API precisa receber e devolver informações em algum formato, que representa os recursos gerenciados por ela. O JSON é um desses formatos possíveis, tendo se popularizado devido a sua leveza, simplicidade, facilidade de leitura por pessoas e máquinas, bem como seu suporte pelas diversas linguagens de programação. Mais detalhes sobre o JSON podem ser encontrados no site [JSON.org](https://www.json.org/json-pt.html).
+
+### CORS (Cross-Origin Resource Sharing)
+- O CORS, em português, “compartilhamento de recursos com origens diferentes”. É um mecanismo utilizado para adicionar cabeçalhos HTTP que informam aos navegadores para permitir que uma aplicação Web seja executada em uma origem e acesse recursos de outra origem diferente. Esse tipo de ação é chamada de requisição cross-origin HTTP. Na prática, então, ele informa aos navegadores se um determinado recurso pode ou não ser acessado. 
 
