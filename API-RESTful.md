@@ -66,4 +66,9 @@
 
 - Para consumir a sua API sem problemas a partir de uma aplicação Front-end, é necessário configurar o CORS e habilitar uma origem específica para consumir a API, basta criar uma classe de configuração implementando `WebMvcConfigurer`, informando o `.allowedOrigins`, que seria o endereço da aplicação Front-end e `.allowedMethods` os métodos que serão permitidos para serem executados.
 
+# Anotações para configurações
+
+### @Configuration
+A anotação @Configuration é usada em classes do Spring para indicar que essa classe é responsável por definir as configurações do aplicativo. Essas configurações podem incluir a definição de beans, configurações de segurança, configurações de banco de dados, entre outras. Ao marcar uma classe com @Configuration, o Spring irá reconhecê-la e aplicar as configurações definidas nessa classe durante a inicialização do aplicativo.
+
 
