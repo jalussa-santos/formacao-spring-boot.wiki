@@ -48,11 +48,23 @@
 ###  @GetMapping
 - A anotação `@GetMapping` é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
 
-# Utilitários para transferência de dados
+# Utilitários para requisições
 
 ### JSON (JavaScript Object Notation)
 - JSON é um formato utilizado para representação de informações, assim como XML e CSV. Uma API precisa receber e devolver informações em algum formato, que representa os recursos gerenciados por ela. O JSON é um desses formatos possíveis, tendo se popularizado devido a sua leveza, simplicidade, facilidade de leitura por pessoas e máquinas, bem como seu suporte pelas diversas linguagens de programação. Mais detalhes sobre o JSON podem ser encontrados no site [JSON.org](https://www.json.org/json-pt.html).
 
 ### CORS (Cross-Origin Resource Sharing)
 - O CORS, em português, “compartilhamento de recursos com origens diferentes”. É um mecanismo utilizado para adicionar cabeçalhos HTTP que informam aos navegadores para permitir que uma aplicação Web seja executada em uma origem e acesse recursos de outra origem diferente. Esse tipo de ação é chamada de requisição cross-origin HTTP. Na prática, então, ele informa aos navegadores se um determinado recurso pode ou não ser acessado. 
+
+### Same-origin policy
+- Por padrão, uma aplicação Front-end, escrita em JavaScript, só consegue acessar recursos localizados na mesma origem da solicitação. Isso acontece por conta da política de mesma origem (same-origin policy), que é um mecanismo de segurança dos Browsers que restringe a maneira de um documento ou script de uma origem interagir com recursos de outra origem. Essa política possui o objetivo de frear ataques maliciosos. 
+
+- Duas URLs compartilham a mesma origem se o protocolo, porta (caso especificado) e host são os mesmos. Quando queremos consumir uma API que roda na porta 8000 a partir de uma aplicação React rodando na porta 3000, API precisa retornar um header chamado Access-Control-Allow-Origin. Dentro dele, é necessário informar as diferentes origens que serão permitidas para consumir a API, em nosso caso: Access-Control-Allow-Origin: http://localhost:3000.
+
+- É possível permitir o acesso de qualquer origem utilizando o símbolo *(asterisco): Access-Control-Allow-Origin: *. Mas isso não é uma medida recomendada, pois permite que origens desconhecidas acessem o servidor, a não ser que seja intencional, como no caso de uma API pública
+
+### Habilitando diferentes origens no Spring Boot
+
+- Para consumir a sua API sem problemas a partir de uma aplicação Front-end, é necessário configurar o CORS e habilitar uma origem específica para consumir a API, basta criar uma classe de configuração implementando `WebMvcConfigurer`, informando o `.allowedOrigins`, que seria o endereço da aplicação Front-end e `.allowedMethods` os métodos que serão permitidos para serem executados.
+
 
