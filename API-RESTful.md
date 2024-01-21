@@ -31,7 +31,7 @@
 
 - Para acessar a aplicação, basta acessar a URL `localhost:8080`
 
-# Anotações para requisições
+# SPRING - Anotações para requisições
 
 ###  Controller
 - Controller é uma classe responsável por receber as requisições HTTP e direcioná-las para as ações corretas dentro de uma aplicação. No contexto do curso, o controller é responsável por receber as requisições relacionadas aos médicos e executar as ações correspondentes, como cadastrar um novo médico. Ele utiliza anotações, como `@RestController` e `@RequestMapping`, para mapear as URLs e definir os métodos que serão executados para cada tipo de requisição.
@@ -47,6 +47,14 @@
 
 ###  @GetMapping
 - A anotação `@GetMapping` é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
+
+# SPRING - Anotações para configurações
+
+### @Configuration
+A anotação @Configuration é usada em classes do Spring para indicar que essa classe é responsável por definir as configurações do aplicativo. Essas configurações podem incluir a definição de beans, configurações de segurança, configurações de banco de dados, entre outras. Ao marcar uma classe com @Configuration, o Spring irá reconhecê-la e aplicar as configurações definidas nessa classe durante a inicialização do aplicativo.
+
+# JAVA - Funções
+Em Java, a palavra-chave "record" é usada para criar classes imutáveis e concisas para representar dados. Um record é uma classe que possui campos, construtor, métodos de acesso (getters) e métodos equals(), hashCode() e toString() automaticamente gerados pelo compilador. Essa sintaxe simplificada permite criar classes de dados de forma mais rápida e legível, sem a necessidade de escrever código repetitivo. Os records são úteis quando se deseja criar objetos simples para armazenar dados, como DTOs (Data Transfer Objects) ou classes de modelo.
 
 # Utilitários para requisições
 
@@ -65,10 +73,3 @@
 ### CORS - Habilitando diferentes origens no Spring Boot
 
 - Para consumir a sua API sem problemas a partir de uma aplicação Front-end, é necessário configurar o CORS e habilitar uma origem específica para consumir a API, basta criar uma classe de configuração implementando `WebMvcConfigurer`, informando o `.allowedOrigins`, que seria o endereço da aplicação Front-end e `.allowedMethods` os métodos que serão permitidos para serem executados.
-
-# Anotações para configurações
-
-### @Configuration
-A anotação @Configuration é usada em classes do Spring para indicar que essa classe é responsável por definir as configurações do aplicativo. Essas configurações podem incluir a definição de beans, configurações de segurança, configurações de banco de dados, entre outras. Ao marcar uma classe com @Configuration, o Spring irá reconhecê-la e aplicar as configurações definidas nessa classe durante a inicialização do aplicativo.
-
-
