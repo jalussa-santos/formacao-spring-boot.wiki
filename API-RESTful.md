@@ -33,12 +33,18 @@
 
 #  Mapeando requisições
 
+###  Controller
+- Controller é uma classe responsável por receber as requisições HTTP e direcioná-las para as ações corretas dentro de uma aplicação. No contexto do curso, o controller é responsável por receber as requisições relacionadas aos médicos e executar as ações correspondentes, como cadastrar um novo médico. Ele utiliza anotações, como `@RestController` e `@RequestMapping`, para mapear as URLs e definir os métodos que serão executados para cada tipo de requisição.
+
 ###  @RestController
-- A anotação @RestController é essencial para que o Spring Boot reconheça a classe como um controlador REST, o que permite que as requisições HTTP sejam devidamente mapeadas para os métodos dentro da classe. Sem essa anotação, o Spring não consegue expor os endpoints da API, o que pode levar ao erro 404 - Not Found ao tentar acessar o recurso. Continue assim, prestando atenção aos detalhes das anotações e ao funcionamento do Spring Boot.
-
-###  @GetMapping
-- A anotação @GetMapping é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método olaMundo() na classe HelloController possui a anotação @GetMapping e é mapeado para a URL /hello. Quando você acessar `localhost:8080/hello` no navegador, a mensagem "Hello World!" será exibida.
-
+- A anotação `@RestController` é essencial para que o Spring Boot reconheça a classe como um controlador REST, o que permite que as requisições HTTP sejam devidamente mapeadas para os métodos dentro da classe. Sem essa anotação, o Spring não consegue expor os endpoints da API, o que pode levar ao erro 404 - Not Found ao tentar acessar o recurso. Continue assim, prestando atenção aos detalhes das anotações e ao funcionamento do Spring Boot.
 
 ### @RequestMapping
-- A anotação @RequestMapping é usada para mapear uma requisição HTTP para um método específico em um controller. No contexto do projeto, a classe HelloController possui a anotação @RequestMapping("/hello"), o que significa que todos os métodos dentro dessa classe serão mapeados para a URL /hello. Portanto, quando você acessar localhost:8080/hello no navegador, o método correspondente será executado e a mensagem "Hello World!" será exibida.
+- A anotação `@RequestMapping` é usada para mapear uma requisição HTTP para um método específico em um controller. No contexto do projeto, a classe `HelloController` possui a anotação `@RequestMapping("/medicos")`, o que significa que todos os métodos dentro dessa classe serão mapeados para a URL `/medicos`. Portanto, quando você acessar `localhost:8080/medicos` no navegador, o método correspondente será executado e a mensagem "Hello World!" será exibida.
+
+### @PostMapping
+- A anotação `@PostMapping` é utilizada em um método de um controller para indicar que ele deve ser executado quando uma requisição do tipo POST é feita para a URL mapeada pelo controller. Essa anotação é uma abreviação das anotações `@RequestMapping` com o método HTTP POST. Ao utilizar `@PostMapping`, não é necessário especificar o método HTTP na anotação, tornando o código mais legível e conciso. No contexto do curso, o método `cadastrar()` do `MedicoController` utiliza a anotação `@PostMapping` para lidar com as requisições POST para a URL "/medicos".
+
+###  @GetMapping
+- A anotação @GetMapping é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
+
