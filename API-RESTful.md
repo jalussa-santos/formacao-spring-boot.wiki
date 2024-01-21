@@ -46,5 +46,5 @@
 - A anotação `@PostMapping` é utilizada em um método de um controller para indicar que ele deve ser executado quando uma requisição do tipo POST é feita para a URL mapeada pelo controller. Essa anotação é uma abreviação das anotações `@RequestMapping` com o método HTTP POST. Ao utilizar `@PostMapping`, não é necessário especificar o método HTTP na anotação, tornando o código mais legível e conciso. No contexto do curso, o método `cadastrar()` do `MedicoController` utiliza a anotação `@PostMapping` para lidar com as requisições POST para a URL "/medicos".
 
 ###  @GetMapping
-- A anotação @GetMapping é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
+- A anotação `@GetMapping` é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
 
