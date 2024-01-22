@@ -16,6 +16,10 @@ Framework desenvolvido de maneira modular, na qual cada recurso que ele disponib
 
 * Spring Boot Test: módulo de configurações para teste do Spring
 
+* Spring Boot Validation: módulo para validação de dados na API, permite definir regras de validação para os campos da entidade.
+
+* Spring Boot Data JPA: módulo para simplificar o acesso e manipulação de dados no banco de dados, utilizando uma abordagem baseada em interfaces e anotações. Isso nos permite escrever consultas de forma mais fácil e eficiente.
+
 ## Módulos curso Formação Java e Spring Boot
 
 * [API RESTful](https://github.com/jalussa-santos/formacao-spring-boot/wiki/API-RESTful)
