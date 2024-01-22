@@ -62,6 +62,9 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 ### JSON (JavaScript Object Notation)
 - JSON é um formato utilizado para representação de informações, assim como XML e CSV. Uma API precisa receber e devolver informações em algum formato, que representa os recursos gerenciados por ela. O JSON é um desses formatos possíveis, tendo se popularizado devido a sua leveza, simplicidade, facilidade de leitura por pessoas e máquinas, bem como seu suporte pelas diversas linguagens de programação. Mais detalhes sobre o JSON podem ser encontrados no site [JSON.org](https://www.json.org/json-pt.html).
 
+### DTO (Data Transfer Object) 
+- O DTO serve para representar os dados de entrada e saída na API. O DTO é uma prática comum para separar a camada de apresentação da camada de negócio, facilitando a manipulação dos dados na API. Sempre que precisarmos receber ou devolver dados da API, criaremos um DTO - sendo uma classe ou record que contém apenas os campos que desejamos receber ou devolver da API
+
 ### CORS (Cross-Origin Resource Sharing) e Same-origin policy
 - O CORS, em português, “compartilhamento de recursos com origens diferentes”. É um mecanismo utilizado para adicionar cabeçalhos HTTP que informam aos navegadores para permitir que uma aplicação Web seja executada em uma origem e acesse recursos de outra origem diferente. Esse tipo de ação é chamada de requisição cross-origin HTTP. Na prática, então, ele informa aos navegadores se um determinado recurso pode ou não ser acessado. 
 
