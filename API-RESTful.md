@@ -31,6 +31,16 @@
 
 - Para acessar a aplicação, basta acessar a URL `localhost:8080`
 
+
+# Configurações do banco de dados
+
+### Instalação do MYSQL
+- No curso foi utilizado o MYSQL com base no tutorial [MySQL: da instalação até a configuração](https://www.alura.com.br/artigos/mysql-instalacao-configuracao)
+
+### Arquivos properties x Arquivos YAML
+-
+ 
+
 # SPRING - Anotações para requisições
 
 ###  Controller
