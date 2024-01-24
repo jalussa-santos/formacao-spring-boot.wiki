@@ -38,8 +38,14 @@
 - No curso foi utilizado o MYSQL com base no tutorial [MySQL: da instalação até a configuração](https://www.alura.com.br/artigos/mysql-instalacao-configuracao)
 
 ### Arquivos properties x Arquivos YAML
--
- 
+- Por padrão, o Spring Boot acessa as configurações definidas no arquivo application.properties, que usa um formato de `chave=valor`. Cada linha é uma configuração única, então é preciso expressar dados hierárquicos usando os mesmos prefixos para nossas chaves, ou seja, precisamos repetir prefixos, neste caso, spring e datasource, como por exemplo:
+
+![image](https://github.com/jalussa-santos/formacao-spring-boot/assets/57122626/1bdfae93-2ed2-4944-b255-bfc853525d97)
+
+- YAML é um outro formato bastante utilizado para definir dados de configuração hierárquica, como é feito no Spring Boot. A configuração se tornou mais legível, pois não contém prefixos repetidos, como por exemplo:
+
+![image](https://github.com/jalussa-santos/formacao-spring-boot/assets/57122626/43425e50-1fb1-4045-8d94-b94bbdb68ed7)
+
 
 # SPRING - Anotações para requisições
 
