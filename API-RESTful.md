@@ -97,6 +97,22 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 ### @Embedded
 - A anotação "@Embedded" é utilizada para indicar que uma classe é embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe embutida serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe embutida seja tratada como parte da entidade principal no banco de dados.
 
+# LOMBOK - Anotações 
+
+### @Getter
+- A anotação "@Getter" é utilizada para gerar automaticamente os métodos getters para os atributos de uma classe. Ela é usada para acessar os valores dos atributos de forma mais conveniente, sem a necessidade de escrever manualmente os métodos getters para cada atributo. Isso torna o código mais conciso e legível.
+
+### @NoArgsConstructor
+- A anotação "@NoArgsConstructor" é utilizada para gerar automaticamente um construtor sem parâmetros para uma classe. Ela é usada para facilitar a criação de objetos dessa classe sem a necessidade de passar argumentos para o construtor. Isso é útil em situações em que desejamos criar objetos vazios ou preencher os atributos posteriormente.
+
+### @AllArgsConstructor
+- A anotação "@AllArgsConstructor" é utilizada para gerar automaticamente um construtor que recebe como parâmetros todos os atributos da classe. Ela é usada para facilitar a criação de objetos dessa classe, evitando a necessidade de escrever manualmente um construtor com todos os atributos como parâmetros. Isso torna o código mais conciso e legível.
+
+### @EqualsAndHashCode
+- A anotação "@EqualsAndHashCode" é utilizada para gerar automaticamente os métodos equals() e hashCode() para uma classe. Ela é usada para comparar objetos dessa classe com base em seus atributos e calcular um código hash único para cada objeto. Isso facilita a comparação e o uso de objetos dessa classe em estruturas de dados como conjuntos (Set) e mapas (Map).
+
+### @Embeddable
+- A anotação "@Embeddable" é utilizada para indicar que uma classe pode ser embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe anotada serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe anotada seja tratada como parte da entidade principal no banco de dados.
 
 # Utilitários para requisições
 
