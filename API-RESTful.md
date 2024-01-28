@@ -97,6 +97,9 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 ### @Embedded
 - A anotação "@Embedded" é utilizada para indicar que uma classe é embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe embutida serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe embutida seja tratada como parte da entidade principal no banco de dados.
 
+### @Embeddable
+- A anotação "@Embeddable" é utilizada para indicar que uma classe pode ser embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe anotada serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe anotada seja tratada como parte da entidade principal no banco de dados.
+
 # LOMBOK - Anotações 
 
 ### @Getter
@@ -110,9 +113,6 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 
 ### @EqualsAndHashCode
 - A anotação "@EqualsAndHashCode" é utilizada para gerar automaticamente os métodos equals() e hashCode() para uma classe. Ela é usada para comparar objetos dessa classe com base em seus atributos e calcular um código hash único para cada objeto. Isso facilita a comparação e o uso de objetos dessa classe em estruturas de dados como conjuntos (Set) e mapas (Map).
-
-### @Embeddable
-- A anotação "@Embeddable" é utilizada para indicar que uma classe pode ser embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe anotada serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe anotada seja tratada como parte da entidade principal no banco de dados.
 
 # Utilitários para requisições
 
