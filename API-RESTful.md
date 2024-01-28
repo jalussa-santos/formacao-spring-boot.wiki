@@ -100,6 +100,15 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 ### @Embeddable
 - A anotação "@Embeddable" é utilizada para indicar que uma classe pode ser embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe anotada serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe anotada seja tratada como parte da entidade principal no banco de dados.
 
+### JPA Repository X DAO
+- As interfaces Repository são uma parte importante do Spring Data JPA. Elas fornecem métodos para manipulação de dados no banco de dados, como inserção, atualização, exclusão e consulta. No exemplo dado, a interface MedicoRepository herda da interface JpaRepository, que já possui implementações padrão para esses métodos. Isso nos permite utilizar esses métodos sem precisar escrever o código manualmente.
+
+- A interface JpaRepository é uma interface fornecida pelo Spring Data JPA que estende a interface PagingAndSortingRepository. Ela fornece métodos para realizar operações de CRUD (Create, Read, Update, Delete) no banco de dados de forma simples e eficiente. Além disso, a JpaRepository também oferece métodos para realizar consultas personalizadas utilizando o mecanismo de criação de consultas do Spring Data JPA. É uma ótima opção para simplificar o acesso e manipulação de dados em uma aplicação Spring Boot.
+
+- DAO (Data Access Object) é um padrão de projeto que tem como objetivo separar a lógica de acesso a dados da lógica de negócio em uma aplicação. Ele fornece uma interface entre a camada de negócio e a camada de persistência, permitindo que as operações de acesso a dados sejam realizadas de forma independente do banco de dados utilizado.
+
+- No contexto do Spring Data JPA, as interfaces Repository podem ser consideradas como implementações do padrão DAO. Elas encapsulam a lógica de acesso a dados e fornecem métodos para realizar operações de CRUD no banco de dados.
+
 # LOMBOK - Anotações 
 
 ### @Getter
