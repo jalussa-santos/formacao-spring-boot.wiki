@@ -46,6 +46,10 @@
 
 ![image](https://github.com/jalussa-santos/formacao-spring-boot/assets/57122626/43425e50-1fb1-4045-8d94-b94bbdb68ed7)
 
+### Flyway
+- O Flyway é uma ferramenta de migração suportada pelo Spring Boot. Ele permite controlar e modificar tabelas do banco de dados de forma automatizada. Na aula, aprendemos a utilizar o Flyway para criar um diretório específico para armazenar os arquivos SQL de migração e criamos o primeiro arquivo SQL para criar a tabela de médicos. 
+
+- Para cada mudança que quisermos executar no banco de dados, precisamos criar um arquivo .sql no projeto e, nele, escrever o trecho do comando SQL que será executado no banco de dados. Precisamos salvá-los em um diretório específico: "db > migration", com o nome, conforme exemplo: "V1__create-table-medicos.sql".
 
 # SPRING - Anotações para requisições
 
