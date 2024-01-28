@@ -76,6 +76,28 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 ### Record
 - Lançado oficialmente no Java 16, mas disponível desde o Java 14 de maneira experimental, em Java, a palavra-chave "record" é usada para criar classes imutáveis e concisas para representar dados. Um record é uma classe que possui campos, construtor, métodos de acesso (getters) e métodos equals(), hashCode() e toString() automaticamente gerados pelo compilador. Essa sintaxe simplificada permite criar classes de dados de forma mais rápida e legível, sem a necessidade de escrever código repetitivo. Os records são úteis quando se deseja criar objetos simples para armazenar dados, como DTOs (Data Transfer Objects) ou classes de modelo.
 
+#SPRING- Anotações JPA 
+
+### @Table
+- A anotação "@Table" é utilizada para mapear uma classe como uma entidade de banco de dados. Ela é usada para definir o nome da tabela que será criada no banco de dados para armazenar os objetos dessa classe.
+
+### @Entity
+- A anotação "@Entity" é utilizada para mapear uma classe como uma entidade de banco de dados. Ela indica que a classe representa uma tabela no banco de dados e que os objetos dessa classe serão persistidos nessa tabela.
+
+### @Id
+- A anotação "@Id" é utilizada para indicar que um atributo da classe é a chave primária da entidade no banco de dados. Ela é usada para identificar de forma única cada registro na tabela.
+
+### @GeneratedValue
+- A anotação "@GeneratedValue" é utilizada em conjunto com a anotação "@Id" para indicar que o valor da chave primária será gerado automaticamente pelo banco de dados. Ela é usada para definir a estratégia de geração do valor da chave primária, como por exemplo, auto incremento. Isso evita que o desenvolvedor precise atribuir manualmente um valor para a chave primária ao inserir um novo registro no banco de dados.
+
+### @Enumerated
+
+- A anotação "@Enumerated" é utilizada para mapear um atributo de uma entidade que representa uma enumeração no banco de dados. Ela é usada para definir como o valor da enumeração será persistido no banco de dados, podendo ser como uma string (EnumType.STRING) ou como um número (EnumType.ORDINAL). Isso permite que a enumeração seja armazenada de forma adequada no banco de dados.
+
+### @Embedded
+- A anotação "@Embedded" é utilizada para indicar que uma classe é embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe embutida serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe embutida seja tratada como parte da entidade principal no banco de dados.
+
+
 # Utilitários para requisições
 
 ### JSON (JavaScript Object Notation)
