@@ -131,7 +131,7 @@
 - A anotação "@EqualsAndHashCode" é utilizada para gerar automaticamente os métodos equals() e hashCode() para uma classe. Ela é usada para comparar objetos dessa classe com base em seus atributos e calcular um código hash único para cada objeto. Isso facilita a comparação e o uso de objetos dessa classe em estruturas de dados como conjuntos (Set) e mapas (Map).
 
 # SPRING - Anotações Bean validation
-- As anotações mencionadas (@Valid, @Email, @NotBlank, @NotNull, @Pattern) são utilizadas para realizar validações nos campos do DTO CadastroMedico e Endereco.  E o 
+- As anotações mencionadas (@Valid, @Email, @NotBlank, @NotNull, @Pattern) são utilizadas para realizar validações nos campos do DTO CadastroMedico e Endereco. Você pode conferir uma lista com as principais anotações do Bean Validation na [documentação oficial](https://jakarta.ee/specifications/bean-validation/3.0/jakarta-bean-validation-spec-3.0.html#builtinconstraints) da especificação.
 
 ### @Valid
 - O @Valid é responsável por integrar o Spring ao Bean Validation e executar as validações.
