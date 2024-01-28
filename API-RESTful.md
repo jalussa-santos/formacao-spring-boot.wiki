@@ -70,7 +70,10 @@
 # SPRING - Anotações para configurações
 
 ### @Configuration
-A anotação @Configuration é usada em classes do Spring para indicar que essa classe é responsável por definir as configurações do aplicativo. Essas configurações podem incluir a definição de beans, configurações de segurança, configurações de banco de dados, entre outras. Ao marcar uma classe com @Configuration, o Spring irá reconhecê-la e aplicar as configurações definidas nessa classe durante a inicialização do aplicativo.
+- A anotação @Configuration é usada em classes do Spring para indicar que essa classe é responsável por definir as configurações do aplicativo. Essas configurações podem incluir a definição de beans, configurações de segurança, configurações de banco de dados, entre outras. Ao marcar uma classe com @Configuration, o Spring irá reconhecê-la e aplicar as configurações definidas nessa classe durante a inicialização do aplicativo.
+
+### @Autowired 
+- @Autowired é uma anotação do Spring Framework que é usada para realizar a injeção de dependência em uma classe. Quando você usa a anotação @Autowired em um campo, método setter ou construtor, o Spring irá procurar uma instância do tipo correspondente e injetá-la automaticamente. No contexto do Spring Boot e do Spring Data JPA, a anotação @Autowired é frequentemente usada para injetar dependências de repositórios em classes de serviço ou controladores. Por exemplo, ao usar a anotação @Autowired em um campo do tipo MedicoRepository em uma classe de serviço, o Spring irá procurar uma instância de MedicoRepository e injetá-la automaticamente na classe de serviço. Essa injeção de dependência facilita a utilização de classes e componentes em conjunto, tornando o código mais modular, testável e de fácil manutenção.
 
 # JAVA - Funções
 ### Record
@@ -101,7 +104,7 @@ A anotação @Configuration é usada em classes do Spring para indicar que essa 
 - A anotação "@Embeddable" é utilizada para indicar que uma classe pode ser embutida em outra classe como um atributo. Ela é usada para definir que os atributos da classe anotada serão mapeados como colunas na tabela da classe que a contém. Isso permite que a classe anotada seja tratada como parte da entidade principal no banco de dados.
 
 ### JPA Repository X DAO
-- As interfaces Repository são uma parte importante do Spring Data JPA. Elas fornecem métodos para manipulação de dados no banco de dados, como inserção, atualização, exclusão e consulta. No exemplo dado, a interface MedicoRepository herda da interface JpaRepository, que já possui implementações padrão para esses métodos. Isso nos permite utilizar esses métodos sem precisar escrever o código manualmente.
+- As interfaces Repository são uma parte importante do Spring Data JPA. Elas fornecem métodos para manipulação de dados no banco de dados, como inserção, atualização, exclusão e consulta. No exemplo dado, a interface MedicoRepository herda da interface JpaRepository, que já possui implementações padrão para esses métodos. Isso nos permite utilizar esses métodos sem precisar escrever o código manualmente. Entre <> da interface, passaremos dois tipos de objeto: O primeiro será o tipo da entidade trabalhada pelo repository, Medico, e o tipo do atributo da chave primária da entidade, Long.
 
 - A interface JpaRepository é uma interface fornecida pelo Spring Data JPA que estende a interface PagingAndSortingRepository. Ela fornece métodos para realizar operações de CRUD (Create, Read, Update, Delete) no banco de dados de forma simples e eficiente. Além disso, a JpaRepository também oferece métodos para realizar consultas personalizadas utilizando o mecanismo de criação de consultas do Spring Data JPA. É uma ótima opção para simplificar o acesso e manipulação de dados em uma aplicação Spring Boot.
 
