@@ -88,6 +88,9 @@ create database nome_data_base;`
 ### @Autowired 
 - @Autowired é uma anotação do Spring Framework que é usada para realizar a injeção de dependência em uma classe. Quando você usa a anotação @Autowired em um campo, método setter ou construtor, o Spring irá procurar uma instância do tipo correspondente e injetá-la automaticamente. No contexto do Spring Boot e do Spring Data JPA, a anotação @Autowired é frequentemente usada para injetar dependências de repositórios em classes de serviço ou controladores. Por exemplo, ao usar a anotação @Autowired em um campo do tipo MedicoRepository em uma classe de serviço, o Spring irá procurar uma instância de MedicoRepository e injetá-la automaticamente na classe de serviço. Essa injeção de dependência facilita a utilização de classes e componentes em conjunto, tornando o código mais modular, testável e de fácil manutenção.
 
+### @Transactional
+- A anotação @Transactional é utilizada no método "cadastrar" do controlador MedicoController para indicar que a operação de salvar um novo médico no banco de dados deve ser realizada dentro de uma transação. Isso garante que, caso ocorra algum erro durante o processo, a transação será revertida e as alterações não serão persistidas no banco de dados.
+
 # JAVA - Funções
 ### Record
 - Lançado oficialmente no Java 16, mas disponível desde o Java 14 de maneira experimental, em Java, a palavra-chave "record" é usada para criar classes imutáveis e concisas para representar dados. Um record é uma classe que possui campos, construtor, métodos de acesso (getters) e métodos equals(), hashCode() e toString() automaticamente gerados pelo compilador. Essa sintaxe simplificada permite criar classes de dados de forma mais rápida e legível, sem a necessidade de escrever código repetitivo. Os records são úteis quando se deseja criar objetos simples para armazenar dados, como DTOs (Data Transfer Objects) ou classes de modelo.
