@@ -128,6 +128,15 @@ create database nome_data_base;`
 
 - No contexto do Spring Data JPA, as interfaces Repository podem ser consideradas como implementações do padrão DAO. Elas encapsulam a lógica de acesso a dados e fornecem métodos para realizar operações de CRUD no banco de dados.
 
+### Entidades JPA x DTOs
+- Em resumo, as entidades JPA representam a estrutura do banco de dados, enquanto as DTOs representam os dados que serão transferidos pela API.
+
+- As entidades JPA são classes que representam as tabelas do banco de dados e são mapeadas utilizando a JPA. Elas possuem anotações que definem as colunas da tabela, os relacionamentos com outras entidades, entre outras configurações.
+
+- Os DTOs são classes que servem como objetos de transferência de dados entre a API e o cliente. Elas são utilizadas para encapsular os dados que serão enviados ou recebidos pela API, permitindo um controle mais preciso sobre quais informações serão expostas e evitando o vazamento de dados sensíveis.
+
+
+
 # LOMBOK - Anotações 
 
 ### @Getter
@@ -166,7 +175,7 @@ create database nome_data_base;`
 - JSON é um formato utilizado para representação de informações, assim como XML e CSV. Uma API precisa receber e devolver informações em algum formato, que representa os recursos gerenciados por ela. O JSON é um desses formatos possíveis, tendo se popularizado devido a sua leveza, simplicidade, facilidade de leitura por pessoas e máquinas, bem como seu suporte pelas diversas linguagens de programação. Mais detalhes sobre o JSON podem ser encontrados no site [JSON.org](https://www.json.org/json-pt.html).
 
 ### DTO (Data Transfer Object) 
-- O DTO serve para representar os dados de entrada e saída na API. O DTO é uma prática comum para separar a camada de apresentação da camada de negócio, facilitando a manipulação dos dados na API. Sempre que precisarmos receber ou devolver dados da API, criaremos um DTO - sendo uma classe ou record que contém apenas os campos que desejamos receber ou devolver da API
+- O DTO serve para representar os dados de entrada e saída na API. O DTO é uma prática comum para separar a camada de apresentação ao cliente da camada de negócio, permitindo definir quais dados serão expostos. Sempre que precisarmos receber ou devolver dados da API, criaremos um DTO - sendo uma classe ou record que contém apenas os campos que desejamos receber ou devolver da API
 
 ### CORS (Cross-Origin Resource Sharing) e Same-origin policy
 - O CORS, em português, “compartilhamento de recursos com origens diferentes”. É um mecanismo utilizado para adicionar cabeçalhos HTTP que informam aos navegadores para permitir que uma aplicação Web seja executada em uma origem e acesse recursos de outra origem diferente. Esse tipo de ação é chamada de requisição cross-origin HTTP. Na prática, então, ele informa aos navegadores se um determinado recurso pode ou não ser acessado. 
