@@ -178,6 +178,17 @@ create database nome_data_base;`
 
 - Pode acontecer de existir algum outro endpoint da API na qual precisamos enviar no JSON o salário dos funcionários, sendo que nesse caso teríamos problemas, pois com a anotação @JsonIgnore tal atributo nunca será enviado no JSON, e ao remover a anotação o atributo sempre será enviado. Perdemos, com isso, a flexibilidade de controlar quando determinados atributos devem ser enviados no JSON e quando não.
 
+### Loop infinito causando StackOverflowError
+- Outro problema muito recorrente ao se trabalhar diretamente com entidades JPA acontece quando uma entidade possui algum autorrelacionamento ou relacionamento bidirecional.
+
+- Ao retornar um objeto do tipo Produto no Controller, o Spring teria problemas para gerar o JSON desse objeto, causando uma exception do tipo StackOverflowError. Esse problema ocorre porque o objeto produto tem um atributo do tipo Categoria, que por sua vez tem um atributo do tipo List<Produto>, causando assim um loop infinito no processo de serialização para JSON. Tal problema pode ser resolvido com a utilização da anotação @JsonIgnore ou com a utilização das anotações @JsonBackReference e @JsonManagedReference, mas também poderia ser evitado com a utilização de um DTO que representa apenas os dados que devem ser devolvidos no JSON.
+
+**@JsonBackReference e @JsonManagedReference**
+
+- É utilizada em relacionamentos bidirecionais entre entidades JPA para evitar a recursão infinita durante a serialização de objetos JSON. Para resolver esse problema, podemos utilizar a anotação @JsonBackReference em um dos lados do relacionamento, no caso no atributo do tipo categoria da classe produto. Essa anotação indica que o lado anotado será ignorado durante a serialização, evitando assim o loop infinito.
+
+- É importante ressaltar que a anotação @JsonBackReference deve ser utilizada apenas em um dos lados do relacionamento, enquanto o outro lado deve utilizar a anotação @JsonManagedReference para indicar que é o lado "gerenciado" do relacionamento, no caso no atributo do tipo List<Produto> da classe categoria.
+
 # Utilitários para requisições
 
 ### JSON (JavaScript Object Notation)
