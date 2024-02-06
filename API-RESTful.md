@@ -128,6 +128,9 @@ create database nome_data_base;`
 
 - No contexto do Spring Data JPA, as interfaces Repository podem ser consideradas como implementações do padrão DAO. Elas encapsulam a lógica de acesso a dados e fornecem métodos para realizar operações de CRUD no banco de dados.
 
+### JPA Repository - SAVE
+- O método repository.save() é utilizado para salvar um objeto no banco de dados. Ele recebe como parâmetro o objeto que você deseja salvar e retorna o objeto salvo com o ID gerado pelo banco de dados. Por exemplo: `repository.save(medico);` Nesse exemplo, um objeto Medico é criado e preenchido com informações. Em seguida, o método save() é chamado passando o objeto medico como parâmetro. Isso irá salvar o objeto no banco de dados.
+
 ### Entidades JPA x DTOs
 - Em resumo, as entidades JPA representam a estrutura do banco de dados, enquanto as DTOs representam os dados que serão transferidos pela API.
 
