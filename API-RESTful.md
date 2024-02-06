@@ -169,6 +169,15 @@ create database nome_data_base;`
 ### @Pattern
 - @Pattern verifica se o campo atende a um padrão específico, definido por uma expressão regular.
 
+# Jackson- Anotações
+
+### @JsonIgnore 
+- É utilizada para indicar que um determinado atributo de uma classe deve ser ignorado durante a serialização ou desserialização de objetos JSON.
+
+- Quando um objeto é convertido para JSON, por exemplo, para ser enviado como resposta em uma requisição, a anotação @JsonIgnore faz com que o atributo marcado seja excluído do JSON resultante. Isso pode ser útil quando se deseja ocultar informações sensíveis ou evitar a exposição de dados desnecessários.
+
+- Pode acontecer de existir algum outro endpoint da API na qual precisamos enviar no JSON o salário dos funcionários, sendo que nesse caso teríamos problemas, pois com a anotação @JsonIgnore tal atributo nunca será enviado no JSON, e ao remover a anotação o atributo sempre será enviado. Perdemos, com isso, a flexibilidade de controlar quando determinados atributos devem ser enviados no JSON e quando não.
+
 # Utilitários para requisições
 
 ### JSON (JavaScript Object Notation)
