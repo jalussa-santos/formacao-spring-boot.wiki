@@ -140,7 +140,17 @@ create database nome_data_base;`
 
 - Os DTOs são classes que servem como objetos de transferência de dados entre a API e o cliente. Elas são utilizadas para encapsular os dados que serão enviados ou recebidos pela API, permitindo um controle mais preciso sobre quais informações serão expostas e evitando o vazamento de dados sensíveis.
 
+### Pageable
 
+- O Pageable é um parâmetro que permite configurar a paginação e ordenação em uma requisição para a API. Utilizando o Pageable, podemos controlar o número de registros exibidos por página e a página a ser exibida.
+
+- O parâmetro "size" é utilizado na URL para controlar o número de registros exibidos por página. Por exemplo, se você utilizar o parâmetro "size=10", a API irá retornar apenas 10 registros por página. Se não passarmos o parâmetro size, o Spring devolverá 20 registros por padrão.
+
+- O parâmetro "page" é utilizado na URL para controlar a página a ser exibida. Por exemplo, se você utilizar o parâmetro "page=2", a API irá retornar a segunda página de resultados. Ex.: `http://localhost:8080/medicos?size=1&page=1`
+
+### Page
+
+- O Page é o tipo de retorno utilizado quando queremos retornar uma página de resultados ao invés de uma lista completa. O JSON devolvido, terá o atributo content, com o array da lista dentro dele. Ao final do objeto de retorno, encontraremos informações relacionadas à paginação.
 
 # LOMBOK - Anotações 
 
