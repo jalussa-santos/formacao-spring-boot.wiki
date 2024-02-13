@@ -133,6 +133,8 @@ create database nome_data_base;`
 
 ###  JPA Repository - findAll
 
+- O método "findAll" é utilizado para buscar todos os registros de uma entidade no banco de dados. Ele é comumente utilizado em operações de listagem.
+
 ### Entidades JPA x DTOs
 - Em resumo, as entidades JPA representam a estrutura do banco de dados, enquanto as DTOs representam os dados que serão transferidos pela API.
 
