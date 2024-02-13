@@ -150,9 +150,17 @@ create database nome_data_base;`
 
 - O parâmetro "page" é utilizado na URL para controlar a página a ser exibida. Por exemplo, se você utilizar o parâmetro "page=2", a API irá retornar a segunda página de resultados. Ex.: `http://localhost:8080/medicos?size=1&page=1`
 
+- Para mudar a ordenação, é utilizado o parâmetro na URL, chamado sort. Junto dele, passamos o nome do atributo na entidade. Se quisermos ordenar pelo nome, por exemplo, passaremos a URL `http://localhost:8080/medicos?sort=nome`. Por padrão, a ordenação acontece de maneira crescente, mas é possível ordenar por ordem decrescente. Para isso, basta adicionar `,desc` à URL. É possível combinar com os parâmetro que vimos no vídeo anterior. Basta adicioná-los na URL, sempre conectando-os com um &, como no exemplo: `http://localhost8080/medicos?sort=crm,desc&size=2&page=1`
+
+- O padrão é 20 resultados por página, e na ordem em que foi cadastrada a informação no banco de dados. Para alterar esse padrão, podemos trocar o padrão da paginação adicionando uma anotação no parâmetro Pageable. O nome dela é @PageableDefault. Na sequência, abrimos parênteses e passamos os atributos size, page e sort. Podemos escolher o atributo que guiará a ordenação, passando entre chaves duplas. Por exemplo, se passarmos lista(@PageableDefault(size = 10, sort = {"nome"}), isso significa que, caso não passemos parâmetros na URL ao fazer o GET, o novo padrão será a exibição de 10 resultados por página, ordenados a partir do nome.
+
 ### Page
 
 - O Page é o tipo de retorno utilizado quando queremos retornar uma página de resultados ao invés de uma lista completa. O JSON devolvido, terá o atributo content, com o array da lista dentro dele. Ao final do objeto de retorno, encontraremos informações relacionadas à paginação.
+
+### Logar o SQL executado
+- Para saber como a query está sendo feita no banco de dados, podemos configurar os properties para que isso seja exibido. A configuração é feita em "src > main > resources > application.properties". Adicionando `spring.jpa.show-sql=true`, os SQLs disparados no banco de dados serão impressos e exibidos numa linha só. Para facilitar a visualização, pode ser configurado o parâmetro, que passa as informações com quebras de linha no aplication.properties", com a propriedade spring.jpa.properties.hibernate.format_sql=true.
+
 
 # LOMBOK - Anotações 
 
