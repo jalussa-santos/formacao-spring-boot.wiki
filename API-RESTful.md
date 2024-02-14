@@ -145,6 +145,9 @@ create database nome_data_base;`
 
 - Os DTOs são classes que servem como objetos de transferência de dados entre a API e o cliente. Elas são utilizadas para encapsular os dados que serão enviados ou recebidos pela API, permitindo um controle mais preciso sobre quais informações serão expostas e evitando o vazamento de dados sensíveis.
 
+### Mass Assignment X Entidades x DTOs
+- Um ataque de Mass Assignment ocorre quando um invasor tenta manipular os dados de um objeto, atribuindo valores a propriedades que não deveriam ser acessíveis ou modificáveis. No contexto da aula, o uso do DTO DadosAtualizacaoMedico ajuda a prevenir esse tipo de ataque, pois apenas os campos permitidos para atualização são enviados na requisição PUT. Além disso, o método atualizarInformacoes() no controller e na classe Endereco garantem que apenas os campos preenchidos sejam atualizados. Dessa forma, é possível evitar que dados indesejados sejam modificados por um atacante.
+
 ### Pageable
 
 - O Pageable é um parâmetro que permite configurar a paginação e ordenação em uma requisição para a API. Utilizando o Pageable, podemos controlar o número de registros exibidos por página e a página a ser exibida.
