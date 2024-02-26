@@ -81,7 +81,10 @@ create database nome_data_base;`
 - A anotação `@GetMapping` é usada para mapear uma requisição HTTP GET para um método específico em um controller. No contexto do projeto, o método `olaMundo()` na classe `HelloController` possui a anotação `@GetMapping` e é mapeado para a URL `/medicos`. Quando você acessar `localhost:8080/medicos` no navegador, a mensagem "Hello World!" será exibida.
 
 ### @PutMapping 
-- O @PutMapping é uma anotação utilizada no Spring Boot para mapear uma requisição HTTP do tipo PUT para um método específico em um controller. Nesse caso, o método atualizar está sendo mapeado para receber uma requisição PUT.
+- O @PutMapping é uma anotação utilizada no Spring Boot para mapear uma requisição HTTP do tipo PUT para um método específico em um controller. Nesse caso, o método atualizar está sendo mapeado para receber uma requisição PUT. O método PUT substitui todos os atuais dados de um recurso pelos dados passados na requisição, ou seja, estamos falando de uma atualização integral. Então, com ele, fazemos a atualização total de um recurso em apenas uma requisição.
+
+### @PatchMapping 
+- O método PATCH, por sua vez, aplica modificações parciais em um recurso. Logo, é possível modificar apenas uma parte de um recurso. Com o PATCH, então, realizamos atualizações parciais, o que torna as opções de atualização mais flexíveis.
 
 # SPRING - Anotações para configurações
 
