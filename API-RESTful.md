@@ -187,6 +187,15 @@ create database nome_data_base;`
 
 - Nas requisições que utilizam paginação, devemos utilizar esses nomes que foram definidos. Por exemplo, para listar os médicos de nossa API trazendo apenas 5 registros da página 2, ordenados pelo e-mail e de maneira decrescente, a URL da requisição deve ser: `http://localhost:8080/medicos?tamanho=5&pagina=1&ordem=email,desc`.
 
+### JPA Repository - getReferenceById
+- É  utilizado para obter uma referência a um objeto do tipo "Medico" com base no seu ID. Ele é utilizado no método "excluir" da classe "MedicoController" para obter a referência do médico que será excluído.
+
+### JPA Repository - deleteById
+- É utilizado para excluir um objeto do tipo "Medico" com base no seu ID. No código fornecido, o método "excluir" da classe "MedicoController" utiliza esse método para excluir o médico marcando-o como inativo, definindo o atributo "ativo" como false. Dessa forma, o médico não é removido do banco de dados, mas sim marcado como inativo.
+
+Copiar texto da Luri para área de transferêcia
+
+
 # LOMBOK - Anotações 
 
 ### @Getter
