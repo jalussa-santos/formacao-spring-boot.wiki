@@ -86,6 +86,12 @@ create database nome_data_base;`
 ### @PatchMapping 
 - O método PATCH, por sua vez, aplica modificações parciais em um recurso. Logo, é possível modificar apenas uma parte de um recurso. Com o PATCH, então, realizamos atualizações parciais, o que torna as opções de atualização mais flexíveis.
 
+### @DeleteMapping
+- É utilizada para mapear uma requisição DELETE em um método específico de um controller no Spring Boot. Ela permite que você defina a URL e os parâmetros necessários para a exclusão de um recurso.
+
+### @PathVariable
+- É utilizada para mapear um parâmetro de uma URL para um parâmetro de um método em um controller no Spring Boot. Ela permite que você obtenha o valor de um parâmetro dinâmico presente na URL da requisição. No contexto da aula, foi utilizado o "@PathVariable" para obter o ID do médico a ser excluído.
+
 # SPRING - Anotações para configurações
 
 ### @Configuration
