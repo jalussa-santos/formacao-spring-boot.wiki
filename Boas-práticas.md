@@ -8,3 +8,5 @@
 
 ### HTTP 201 Created
 - O código de resposta HTTP 201 Created é utilizado para indicar que uma requisição de criação foi bem-sucedida. No contexto do código apresentado, o ResponseEntity com o código 201 é retornado no método de cadastro de um novo médico, indicando que o cadastro foi realizado com sucesso. Isso garante uma resposta adequada para a requisição de criação.
+
+- O Created pode retornar um cabeçalho, o cabeçalho Location, que indica o endereço do recurso cadastrado na API. Ele é utilizado para informar ao cliente onde encontrar o recurso recém-criado.
