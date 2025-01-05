@@ -37,7 +37,7 @@ Quando você digita uma URL e recebe a mensagem Error 404, significa que essa UR
 
 - Error 500
 É um erro menos comum, mas de vez em quando ele aparece. Esse erro significa que há um problema com alguma das bases que faz uma aplicação rodar. Esse erro pode ser, basicamente, no servidor que mantém a aplicação no ar ou na comunicação com o sistema de arquivos, que fornece a infraestrutura para a aplicação. Por padrão, exceções não tratadas no código são interpretadas pelo Spring Boot como erro 500.
-
+Por padrão, exceções não tratadas no código são interpretadas pelo Spring Boot como erro 500.
 
 - Error 503
 O erro 503 significa que o serviço acessado está temporariamente indisponível. Causas comuns são um servidor em manutenção ou sobrecarregado. Ataques maliciosos, como o DDoS, causam bastante esse problema.
@@ -48,3 +48,7 @@ Uma dica final: dificilmente conseguimos guardar em nossa cabeça o que cada có
 
 ### Stacktrace
 - A propriedade trace, sendo a stack trace do erro é exibida no console, informando qual a exception que ocorreu. Porém, não é uma boa prática retornarmos um stack trace para o usuário da API, seja em uma aplicação front-end ou aplicativo mobile que está consumindo a nossa API. Para seguir a boa prática é incluído no `application.properties` a linha `server.error.include-stacktrace=never`. Para saber mais, você pode acessar a documentação oficial no link: [Common Application Properties](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html).
+
+### Erro 404
+- Ao passarmos um ID inexistente na tabela do banco de dados, ele envia uma exception do tipo EntityNotFoundException. Uma forma de lidar com essa situação, seria isolar o código do método de específico (ex.: método detalhar), dentro de um try-catch, fazer a captura da exception, e devolver o código 404. Ao fazermos isso, estamos tratando o erro somente no método de específico e não em outros métodos e controllers, onde também pode ocorrer o erro. 
+- Por isso, ao invés de duplicarmos o try-catch no código, podemos usar o recurso do Spring para isolar esse tipo de tratamento de erros, através de uma classe "TratadorErros" isolada com os métodos tratando as exceções. Para carregar essa classe, é necessário termos à anotação `@RestControllerAdvice` e no método incluir a anotação e o parâmetro: `@ExceptionHandler(EntityNotFoundException.class)` para o Spring saber que se em qualquer controller do projeto for lançado uma exceção EntityNotFoundException, é para chamar o método tratarErro404() que retornar um `ResponseEntity.notFound()`
